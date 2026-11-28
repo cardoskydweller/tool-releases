@@ -409,6 +409,21 @@
       "kind": "binary",
       "version": "0.5.0"
     },
+    "flakecount": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "4911144a44713b6310f401fe54490453530b2c1ea33641067bdd3a795dea611f",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/flakecount-v0.1.0/flakecount-0.1.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "88983a794c88850782f3737879455d71547d50cfb2eb019fffc9b6aee8a6c703",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/flakecount-v0.1.0/flakecount-0.1.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "b128899",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "fleet": {
       "assets": {
         "aarch64-apple-darwin": {
