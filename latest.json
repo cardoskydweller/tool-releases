@@ -292,17 +292,17 @@
     "docgrep": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "7a5fa383f41087b4e409fa35384ca971ed92f24b387ea3beaea995433e0de668",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/docgrep-v0.2.1/docgrep-0.2.1-aarch64-apple-darwin"
+          "sha256": "4a7aaee1b0bb11fc16c208c48b30bdf370b0705c7cafa16bf4ff88201bff7892",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/docgrep-v0.2.2/docgrep-0.2.2-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "3ed164eaef14c7bbb59b629f9d348334e9442960f184a280acd1401dfdcf0dc8",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/docgrep-v0.2.1/docgrep-0.2.1-x86_64-unknown-linux-musl"
+          "sha256": "09bc4df2776f16a6f244986a95f1eaadc998ed873905b821dbc83e3a8eb01942",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/docgrep-v0.2.2/docgrep-0.2.2-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "75913a5",
+      "commit": "0b43d03",
       "kind": "binary",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     "docpage": {
       "assets": {
