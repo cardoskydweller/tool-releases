@@ -561,17 +561,17 @@
     "loopenv": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "813a7f20a18f428b44f7e309486f297fd90b4c504282b1be3a2d4407b40461e2",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/loopenv-v0.13.1/loopenv-0.13.1-aarch64-apple-darwin"
+          "sha256": "0b2340e844e2e127928fd89f8f269857bd97683d97489876362844fe1849fde3",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/loopenv-v0.14.0/loopenv-0.14.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "0f32653fac685f4f2a2326a43aa539db54ad94b63d47ca11a2e66e485151aeeb",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/loopenv-v0.13.1/loopenv-0.13.1-x86_64-unknown-linux-musl"
+          "sha256": "82c2293f3d2d035b34f96bbf29b4f2e4ba838011b14c90bbe1f3f44f9baedaa3",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/loopenv-v0.14.0/loopenv-0.14.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "6141ace",
+      "commit": "06287f6",
       "kind": "binary",
-      "version": "0.13.1"
+      "version": "0.14.0"
     },
     "lumen-device-state": {
       "assets": {
