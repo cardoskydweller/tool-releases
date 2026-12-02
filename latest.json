@@ -543,6 +543,21 @@
       "kind": "binary",
       "version": "0.26.0"
     },
+    "linkcheck": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "7583c59e04a0af5830dc0ab47db4b63cd8a78c3864679a187381415567509417",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.0/linkcheck-0.1.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "970a5ec330466cd72026812d96403deea7d30156d25fac4b139f0b7bb1f294da",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.0/linkcheck-0.1.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "dc1522c",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "linuxci": {
       "assets": {
         "aarch64-apple-darwin": {
