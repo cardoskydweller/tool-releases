@@ -595,6 +595,17 @@
       "kind": "binary",
       "version": "0.6.0"
     },
+    "macstrings": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "7757c295539b825741e754f39cc97b15229e000a60450b85776963dba7511886",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/macstrings-v0.1.0/macstrings-0.1.0-aarch64-apple-darwin"
+        }
+      },
+      "commit": "2ca7de5",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "maplint": {
       "assets": {
         "aarch64-apple-darwin": {
