@@ -367,17 +367,17 @@
     "fake-ses": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "47818c9e13043adace142a83c9316746636fc5c1ab59eb404a521cac35c61ab7",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/fake-ses-v0.1.4/fake-ses-0.1.4-aarch64-apple-darwin"
+          "sha256": "d29065d353fd2b025540f6f862ba8e233cbd0c6dcaa102434152c4bd68a3aad9",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/fake-ses-v0.2.0/fake-ses-0.2.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "52afcdc62704c09992bc34363f174752d373eacadd44ea773f51fc791f353d89",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/fake-ses-v0.1.4/fake-ses-0.1.4-x86_64-unknown-linux-musl"
+          "sha256": "efb5f9ad54fa9a08660f7483642b57e657ff0a54092b23946760e0bbd0e646c4",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/fake-ses-v0.2.0/fake-ses-0.2.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "0f7950b",
+      "commit": "527107c",
       "kind": "binary",
-      "version": "0.1.4"
+      "version": "0.2.0"
     },
     "fanpr": {
       "assets": {
