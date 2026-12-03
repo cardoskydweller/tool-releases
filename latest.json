@@ -64,17 +64,17 @@
     "board": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "ea77309691dde98ab449bd712771969739ae6d789b84581eeceff264b4d004f3",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/board-v0.15.0/board-0.15.0-aarch64-apple-darwin"
+          "sha256": "179a28ea84b7d9d497ce21a5c70177103839edf427825719a623ba6c203bff07",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/board-v0.15.1/board-0.15.1-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "7b7488fcd97998e522ef2c84e6790b1e70a32dff56ad688bafce78e207c329ab",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/board-v0.15.0/board-0.15.0-x86_64-unknown-linux-musl"
+          "sha256": "5911abfcf9786af1fa6a6855f892ec00a82a48d7e8d40cd01b83f38fff4d513b",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/board-v0.15.1/board-0.15.1-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "013cec4",
+      "commit": "747008f",
       "kind": "binary",
-      "version": "0.15.0"
+      "version": "0.15.1"
     },
     "brazewire": {
       "assets": {
