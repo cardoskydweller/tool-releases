@@ -804,6 +804,21 @@
       "kind": "binary",
       "version": "0.5.0"
     },
+    "rescount": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "b457c164a15206b27570b88a56392e1e269f17081304741bdc4a20f5b6ae482d",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/rescount-v0.1.0/rescount-0.1.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "f3b4b58c4fd9e92237b4817fe8d509117d60360a7ed9a92361c3afec9fecf7ce",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/rescount-v0.1.0/rescount-0.1.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "3b3064c",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "revpack": {
       "assets": {
         "aarch64-apple-darwin": {
