@@ -180,17 +180,17 @@
     "copseat": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "cffddfbde2ae2cf86bce77a053fb767fa9a31e7d4a0bef1af51a7c377184157b",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/copseat-v0.2.0/copseat-0.2.0-aarch64-apple-darwin"
+          "sha256": "6de6465145734580ad5c5b499ea1f074008782d32b849ce8356b9a631ecf1a01",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/copseat-v0.2.1/copseat-0.2.1-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "2d10db3d7d239a267bce518b36512ccebb8ace8aeb0936dd39633722188eb6e2",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/copseat-v0.2.0/copseat-0.2.0-x86_64-unknown-linux-musl"
+          "sha256": "7e393c559d6fd62d714e955113632e3b1d50551dadecb67ed62e2ee3417876fd",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/copseat-v0.2.1/copseat-0.2.1-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "d20ff8e",
+      "commit": "ad14da3",
       "kind": "binary",
-      "version": "0.2.0"
+      "version": "0.2.1"
     },
     "cosmoshape": {
       "assets": {
