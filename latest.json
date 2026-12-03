@@ -528,21 +528,6 @@
       "kind": "binary",
       "version": "0.21.0"
     },
-    "ledger": {
-      "assets": {
-        "aarch64-apple-darwin": {
-          "sha256": "5e14a5647eb47d5a5b86f5e89275c2acdbb77383d5d6e0c36c514770535a42b8",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ledger-v0.27.0/ledger-0.27.0-aarch64-apple-darwin"
-        },
-        "x86_64-unknown-linux-musl": {
-          "sha256": "faa6ba3742186468f7a3c9ad42677011978df9e8657e778c2e420fbadbf25f34",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ledger-v0.27.0/ledger-0.27.0-x86_64-unknown-linux-musl"
-        }
-      },
-      "commit": "d0e3489",
-      "kind": "binary",
-      "version": "0.27.0"
-    },
     "linkcheck": {
       "assets": {
         "aarch64-apple-darwin": {
