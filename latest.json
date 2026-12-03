@@ -531,17 +531,17 @@
     "linkcheck": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "7583c59e04a0af5830dc0ab47db4b63cd8a78c3864679a187381415567509417",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.0/linkcheck-0.1.0-aarch64-apple-darwin"
+          "sha256": "7b7b9f956996dca251bb6704c208425e95e84a32a98ae70a852854b343df25b6",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.1/linkcheck-0.1.1-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "970a5ec330466cd72026812d96403deea7d30156d25fac4b139f0b7bb1f294da",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.0/linkcheck-0.1.0-x86_64-unknown-linux-musl"
+          "sha256": "7419b4810ba6d6fbf2ac3c998c3f821d8373efcc452ca2edfb4e148257cc7895",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/linkcheck-v0.1.1/linkcheck-0.1.1-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "dc1522c",
+      "commit": "95768bd",
       "kind": "binary",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     "linuxci": {
       "assets": {
