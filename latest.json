@@ -706,17 +706,17 @@
     "pushsplit": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "107dddb96897d139ee974de0ded160d77202e3055e9f21f26d0da7f9fbc8174a",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/pushsplit-v0.1.0/pushsplit-0.1.0-aarch64-apple-darwin"
+          "sha256": "96ec8d8f7da1207629ceb1362db069d73398ceab5166b46795c794fcf3f7e3ca",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/pushsplit-v0.1.1/pushsplit-0.1.1-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "894a3a0cd541bf18cdaeef305a96cc710db034bd3e24a3968c590775579644f8",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/pushsplit-v0.1.0/pushsplit-0.1.0-x86_64-unknown-linux-musl"
+          "sha256": "5b9bbf405ad7fe5f3669e7347b0eeeb40c80023ea854c5b15a7611fbeeb84985",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/pushsplit-v0.1.1/pushsplit-0.1.1-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "6724b7d",
+      "commit": "1acb013",
       "kind": "binary",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     "quiet": {
       "assets": {
