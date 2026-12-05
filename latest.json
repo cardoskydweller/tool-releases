@@ -923,17 +923,17 @@
     "secretdiff": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "dba69384d49008ffef8454e1c42796aa625d8a6be164ea5f9d0084149b71bbd0",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/secretdiff-v0.3.2/secretdiff-0.3.2-aarch64-apple-darwin"
+          "sha256": "366dcaa250226a03ff7bede6143b7b6a175abefb4d3d625b6cc983f2134f172c",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/secretdiff-v0.4.0/secretdiff-0.4.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "fca54d16c87f9249415668bf2bc108ec96314d5867d192efee31c84bfaf8684e",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/secretdiff-v0.3.2/secretdiff-0.3.2-x86_64-unknown-linux-musl"
+          "sha256": "a62a8142e222dba775b6797bf39486128c7f655f443fe4b1a5e73fd95e45632a",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/secretdiff-v0.4.0/secretdiff-0.4.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "e173acb",
+      "commit": "1d85153",
       "kind": "binary",
-      "version": "0.3.2"
+      "version": "0.4.0"
     },
     "signcheck": {
       "assets": {
