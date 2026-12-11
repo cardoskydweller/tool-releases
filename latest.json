@@ -1144,6 +1144,17 @@
       "kind": "binary",
       "version": "0.2.0"
     },
+    "wafetch": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "a14757914adb9ca03c8c377ca63df8d7098122e27706a9f8411d53d8ddb29d5b",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/wafetch-v0.1.0/wafetch-0.1.0-aarch64-apple-darwin"
+        }
+      },
+      "commit": "b6a1b80",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "walklint": {
       "assets": {
         "aarch64-apple-darwin": {
