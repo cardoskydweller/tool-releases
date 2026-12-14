@@ -139,13 +139,13 @@
     "ciquota": {
       "assets": {
         "any": {
-          "sha256": "eba5081b725bd063ac18fcb6438c103e1f7ef03e277943a48e75bc6a7f4898cf",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciquota-v0.2.1/ciquota-0.2.1-any"
+          "sha256": "2e156ca91f0c2e3dedcab30ed8fee82ab4ae23be71bcc1ae0c6d1cc576d91d80",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciquota-v0.2.2/ciquota-0.2.2-any"
         }
       },
-      "commit": "4ea2d21",
+      "commit": "906939a",
       "kind": "script",
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     "ciwatch": {
       "assets": {
