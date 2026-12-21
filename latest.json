@@ -882,17 +882,17 @@
     "ruling": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "ca5d2c26f429e3e59842925a9fed74453327a9c0a00ffb7d224aee39aa5ad7e3",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ruling-v0.6.2/ruling-0.6.2-aarch64-apple-darwin"
+          "sha256": "5ea2fd2ec6685e0d2f0479a7103849f5dbd3a28efb68b6e58a36ec57cf1e5912",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ruling-v0.7.0/ruling-0.7.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "0d28ea380a8767c3172f230484c72fdd4b9ea56c2be8dc80467f4fe18b8d78b7",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ruling-v0.6.2/ruling-0.6.2-x86_64-unknown-linux-musl"
+          "sha256": "b5121fc31a5ca2fad2d6a790f67f65b81644f0124be6ee42f493f1265c24d0ab",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ruling-v0.7.0/ruling-0.7.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "5f6ddd9",
+      "commit": "1382e35",
       "kind": "binary",
-      "version": "0.6.2"
+      "version": "0.7.0"
     },
     "said": {
       "assets": {
