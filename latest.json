@@ -150,17 +150,17 @@
     "ciwatch": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "fb0d158386253ac8688e3e28777c75bfcfdda330cf46c34a5d2677be9e026688",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciwatch-v0.3.2/ciwatch-0.3.2-aarch64-apple-darwin"
+          "sha256": "fc100aed3349e24ba808043c0cd0698ea039dcd7aad53535068563ddcabf44af",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciwatch-v0.4.0/ciwatch-0.4.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "dbc9015925150929a0b4fd6af5aab978d104f59866197d122ed6cf9166107862",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciwatch-v0.3.2/ciwatch-0.3.2-x86_64-unknown-linux-musl"
+          "sha256": "4e4a14b64956ede1439de3517bea7af3e69460ff291d3f11b7eb41da8f0a7d92",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/ciwatch-v0.4.0/ciwatch-0.4.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "30363a7",
+      "commit": "20f7987",
       "kind": "binary",
-      "version": "0.3.2"
+      "version": "0.4.0"
     },
     "contrast": {
       "assets": {
