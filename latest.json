@@ -833,17 +833,17 @@
     "regesta": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "b40c892f522b0f6d17153dc54718ba7053c86ef8c8123b50fe7a4bb07c7f05ae",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/regesta-v0.28.0/regesta-0.28.0-aarch64-apple-darwin"
+          "sha256": "f67c533f22c7ba71de058694e9e3dfc2d7b36d6ddfd1143b7368ed32c284f5f8",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/regesta-v0.29.0/regesta-0.29.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "d153ab4b5a64cbb79737a35fb5e903f79f9f3efbfb5636ab2291f8b0f6d1e0c6",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/regesta-v0.28.0/regesta-0.28.0-x86_64-unknown-linux-musl"
+          "sha256": "9e33c5b27190ace4fcd23f685855dd8523c53776a6fa30961639490a1a627c5a",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/regesta-v0.29.0/regesta-0.29.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "06bcfc3",
+      "commit": "982e605",
       "kind": "binary",
-      "version": "0.28.0"
+      "version": "0.29.0"
     },
     "relcheck": {
       "assets": {
