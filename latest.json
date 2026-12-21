@@ -994,17 +994,17 @@
     "stelint": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "25e9ad4c252677976e92069ad61120d8de757ac7a62d0af53076a9d813e87dee",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/stelint-v0.2.2/stelint-0.2.2-aarch64-apple-darwin"
+          "sha256": "8a49f0f45e4e4430af0c565c6f9d9d30cd871c9a4d5fd7ad8b8c38a36054c7a7",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/stelint-v0.3.0/stelint-0.3.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "e5da1ba82e6182d7d87ee78315db6902e78ea9fd7c5ea82da22d43002029f0e8",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/stelint-v0.2.2/stelint-0.2.2-x86_64-unknown-linux-musl"
+          "sha256": "d81b17970b54524b7174806a63460bf1f1b8bfceeaa8fb6fa62ca2a9ddb4f2ba",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/stelint-v0.3.0/stelint-0.3.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "0ff386c",
+      "commit": "072faac",
       "kind": "binary",
-      "version": "0.2.2"
+      "version": "0.3.0"
     },
     "steplint": {
       "assets": {
