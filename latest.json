@@ -222,6 +222,21 @@
       "kind": "binary",
       "version": "0.1.2"
     },
+    "dapprobe": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "2526cb054e0062959ad2d1e3e8b44904363b6465d10838c99f3cf833ab5aa5bd",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dapprobe-v0.1.0/dapprobe-0.1.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "31732b5e328d88eb14087b693fdd14d9227e4cf79e6988ba20102bdc21c361f4",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dapprobe-v0.1.0/dapprobe-0.1.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "fc3da57",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "dbgwire": {
       "assets": {
         "aarch64-apple-darwin": {
