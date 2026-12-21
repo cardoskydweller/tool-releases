@@ -349,6 +349,21 @@
       "kind": "binary",
       "version": "0.1.3"
     },
+    "engineart": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "14c79a43349d49782795ae15cf5110525457a714abd7df8bf43de03ecac93805",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/engineart-v0.1.0/engineart-0.1.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "c2a3855320adc15fc278abaa6046eb3270c8654ac24045e0539d38289cf6f21c",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/engineart-v0.1.0/engineart-0.1.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "380720e",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "fake-apns": {
       "assets": {
         "aarch64-apple-darwin": {
