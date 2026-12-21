@@ -636,6 +636,17 @@
       "kind": "binary",
       "version": "0.4.2"
     },
+    "memtree": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "b1f08a59651a766ec0a0066b576ace974e501c087565615b842792a4c8daf6d1",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/memtree-v0.1.0/memtree-0.1.0-aarch64-apple-darwin"
+        }
+      },
+      "commit": "b5c98e5",
+      "kind": "binary",
+      "version": "0.1.0"
+    },
     "mergebump": {
       "assets": {
         "aarch64-apple-darwin": {
