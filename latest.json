@@ -1072,17 +1072,17 @@
     "toolship": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "0672ae1688bb1d8af8e9597b579fa283ac4d41fbf5821054b645837a2b37a033",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/toolship-v0.20.0/toolship-0.20.0-aarch64-apple-darwin"
+          "sha256": "ee0b9056de70d12dae0343bf387f71de54145b0d107542df66c531e946dc9368",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/toolship-v0.21.0/toolship-0.21.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "7607e7882655afbb093dca7c3d8cb454b152b468f43837e4f9eff68d62f7d052",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/toolship-v0.20.0/toolship-0.20.0-x86_64-unknown-linux-musl"
+          "sha256": "2915a7e8b314c45502bea71e68fb8d613546db798b1154f4c30256238ae3d533",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/toolship-v0.21.0/toolship-0.21.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "3ab571e",
+      "commit": "ebafb48",
       "kind": "binary",
-      "version": "0.20.0"
+      "version": "0.21.0"
     },
     "tstate": {
       "assets": {
