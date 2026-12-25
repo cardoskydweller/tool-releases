@@ -558,6 +558,21 @@
       "kind": "binary",
       "version": "0.22.0"
     },
+    "isolens": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "bf6e3bcddb73ebc89732abc19c6ae5450c781579d0d3434e9ebda2a009bca621",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/isolens-v0.2.0/isolens-0.2.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "7f154a84a35267bd4690478da96e35c7667991ae8c80af4d8c1e0258f683efb0",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/isolens-v0.2.0/isolens-0.2.0-x86_64-unknown-linux-musl"
+        }
+      },
+      "commit": "fd0bd5c",
+      "kind": "binary",
+      "version": "0.2.0"
+    },
     "linkcheck": {
       "assets": {
         "aarch64-apple-darwin": {
