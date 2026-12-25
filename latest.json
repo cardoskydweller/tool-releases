@@ -534,14 +534,18 @@
     },
     "gh-as": {
       "assets": {
-        "any": {
-          "sha256": "ce8b8a6524f187f827f76f01758feb664d2a39d0b463c4024153fd8a5632ad3c",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/gh-as-v0.3.0/gh-as-0.3.0-any"
+        "aarch64-apple-darwin": {
+          "sha256": "5b9d3e2c658ef637cae83047b91bf197b40d1fda6a585bda9d6d2a4aa3d81f67",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/gh-as-v0.4.0/gh-as-0.4.0-aarch64-apple-darwin"
+        },
+        "x86_64-unknown-linux-musl": {
+          "sha256": "be7bcb100b562ad5c4f0363d996064a8db35bfdc28adf49c129906d0e3566aac",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/gh-as-v0.4.0/gh-as-0.4.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "65a3dc5",
-      "kind": "script",
-      "version": "0.3.0"
+      "commit": "6cbc54e",
+      "kind": "binary",
+      "version": "0.4.0"
     },
     "gopola": {
       "assets": {
