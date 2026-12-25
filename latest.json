@@ -1304,17 +1304,17 @@
     "zshguard": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "4e0f34d16c0d3135dcf6d93a9986048fa868019e28025508ade9319d2a05e656",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/zshguard-v0.17.0/zshguard-0.17.0-aarch64-apple-darwin"
+          "sha256": "7687c2a6b924900048eb86e710b53879f1bab39f68e3d92bcde2085dc80205fe",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/zshguard-v0.18.0/zshguard-0.18.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "dc7e510a23350f7a8e45104b4bf958be12c35a280507e8ee8738fa2e012c026f",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/zshguard-v0.17.0/zshguard-0.17.0-x86_64-unknown-linux-musl"
+          "sha256": "f3f5d37b6e2302736e6be4b45b204f9c2d1aaf2cbfd0be42ea9202c8f54edae4",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/zshguard-v0.18.0/zshguard-0.18.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "5995ce1",
+      "commit": "d4b390f",
       "kind": "binary",
-      "version": "0.17.0"
+      "version": "0.18.0"
     }
   }
 }
