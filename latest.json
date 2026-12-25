@@ -777,17 +777,17 @@
     "quiet": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "dc69fa58a4240ab13a51b99808bbacc404b065d4753d9fd25aee852890e3efb2",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/quiet-v0.2.1/quiet-0.2.1-aarch64-apple-darwin"
+          "sha256": "f36cc4bb069e67bee1a7ff653f086549f1f7f65695ce57d25624a26e98b46db6",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/quiet-v0.3.0/quiet-0.3.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "d59a9806b348c3eb9d68b99cb01f570b36baf61264337a4a9227ede4c13ffa46",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/quiet-v0.2.1/quiet-0.2.1-x86_64-unknown-linux-musl"
+          "sha256": "8733786aaa9c935764a91b37601374553f129e0d988ff006387892f51e5fd1f3",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/quiet-v0.3.0/quiet-0.3.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "9498ab8",
+      "commit": "fc3f57b",
       "kind": "binary",
-      "version": "0.2.1"
+      "version": "0.3.0"
     },
     "rcget": {
       "assets": {
