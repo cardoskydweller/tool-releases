@@ -270,17 +270,17 @@
     "dev": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "fce7b4c07a06af4493d6080b12c44e6c7ff1e722a65b183c28f7f8b04ab258bd",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dev-v0.22.0/dev-0.22.0-aarch64-apple-darwin"
+          "sha256": "dde19476ea3c96041812ecb6c7727e73f21e6f96086a46cbff18353e664c89f7",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dev-v0.23.0/dev-0.23.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "6886b8803ab60cc208b73cbfc8251401d582145a7e30d1df08265a50a6f86e35",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dev-v0.22.0/dev-0.22.0-x86_64-unknown-linux-musl"
+          "sha256": "b7d73d08838ab55c14823851eea84fe7d003bb6046143aa6562ec2a9ffa32d93",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/dev-v0.23.0/dev-0.23.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "a8d6309",
+      "commit": "900d83f",
       "kind": "binary",
-      "version": "0.22.0"
+      "version": "0.23.0"
     },
     "difflint": {
       "assets": {
