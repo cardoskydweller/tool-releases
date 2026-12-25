@@ -807,17 +807,17 @@
     "redrun": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "843ea835e8c14f26f0f7a5bec3e3fe013900715f5c6af3818fb34e1a01c0a2c8",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/redrun-v0.7.0/redrun-0.7.0-aarch64-apple-darwin"
+          "sha256": "5cc114e60a1083b43d680949a6bc16117f9636f388d36f649c274551cd54e7e1",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/redrun-v0.8.0/redrun-0.8.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "c12bdd45cb329e5696e678bdba6f3256337aadc37d819fb82a8695f192115236",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/redrun-v0.7.0/redrun-0.7.0-x86_64-unknown-linux-musl"
+          "sha256": "fb2f6d936be141ee275d16c9ae7e85f9176d9a52b379db07fa73ade56f7dcccd",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/redrun-v0.8.0/redrun-0.8.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "61d6e66",
+      "commit": "e7a0bba",
       "kind": "binary",
-      "version": "0.7.0"
+      "version": "0.8.0"
     },
     "refcap": {
       "assets": {
