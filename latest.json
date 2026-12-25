@@ -617,13 +617,13 @@
     "machina": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "6f6a286813a0dc0f159fa1faceb36110599d2701461b5df53eab9d59697d816d",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/machina-v0.6.0/machina-0.6.0-aarch64-apple-darwin"
+          "sha256": "6f31463368e46479e5dc2e4d34c81618cb2919e1d2b5155397b3a01379828f9f",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/machina-v0.7.0/machina-0.7.0-aarch64-apple-darwin"
         }
       },
-      "commit": "9ebd4f8",
+      "commit": "30eccf7",
       "kind": "binary",
-      "version": "0.6.0"
+      "version": "0.7.0"
     },
     "macstrings": {
       "assets": {
