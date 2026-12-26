@@ -61,6 +61,17 @@
       "kind": "binary",
       "version": "0.1.2"
     },
+    "appwrites": {
+      "assets": {
+        "aarch64-apple-darwin": {
+          "sha256": "04871a2cc065602e05cead14b9d2a2443f271f12a311609964a3726b0fd71880",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/appwrites-v0.1.1/appwrites-0.1.1-aarch64-apple-darwin"
+        }
+      },
+      "commit": "139e5bc",
+      "kind": "binary",
+      "version": "0.1.1"
+    },
     "board": {
       "assets": {
         "aarch64-apple-darwin": {
