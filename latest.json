@@ -1263,17 +1263,17 @@
     "wt": {
       "assets": {
         "aarch64-apple-darwin": {
-          "sha256": "5add6f2479e622c6b3ba4468c5600071ab8afc4d1d94d446633b82f50f5189c2",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/wt-v0.11.2/wt-0.11.2-aarch64-apple-darwin"
+          "sha256": "52eb3d558aa6370f4a97f9ac31c52cee5abf8602ab1a776743fe48184b414325",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/wt-v0.12.0/wt-0.12.0-aarch64-apple-darwin"
         },
         "x86_64-unknown-linux-musl": {
-          "sha256": "6e9583598efa1310f42fde0591bcb1ce7ab8c1556b0b2f3c5f89d0b91dc6e6ae",
-          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/wt-v0.11.2/wt-0.11.2-x86_64-unknown-linux-musl"
+          "sha256": "774a7477b47a3dc77974f8204c3083f990c51da47780494af5bceee74510d1d0",
+          "url": "https://github.com/cardoskydweller/tool-releases/releases/download/wt-v0.12.0/wt-0.12.0-x86_64-unknown-linux-musl"
         }
       },
-      "commit": "cc6ba95",
+      "commit": "aeeb93e",
       "kind": "binary",
-      "version": "0.11.2"
+      "version": "0.12.0"
     },
     "xctest-run": {
       "assets": {
